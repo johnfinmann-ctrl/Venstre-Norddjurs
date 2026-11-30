@@ -1,5 +1,4 @@
-Venstre Norddjurs – julepopup v3.2
-Upload index.html til roden af GitHub-repositoriet Venstre-Norddjurs og erstat den eksisterende index.html.
-Julehilsenen vises ved hver ny indlæsning i november og december 2026.
-Luk via kryds eller Se hjemmesiden. Se julehilsen kan åbne den igen.
-Billedet er indbygget i index.html.
+Venstre Norddjurs v3.4 – mobil- og iPad-ikon
+Upload ALLE filer i denne ZIP til GitHub-repositoryets rod, så index.html ligger samme sted som apple-touch-icon.png og manifest.webmanifest. Erstat den gamle index.html.
+På iPhone/iPad: Slet eventuelt det gamle ikon fra hjemmeskærmen, åbn hjemmesiden i Safari og vælg Del > Føj til hjemmeskærm.
+Indholdet på hjemmesiden er bevaret fra v3.3.

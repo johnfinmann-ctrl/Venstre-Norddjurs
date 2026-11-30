@@ -1,1 +1,24 @@
-{"name":"Venstre Norddjurs","short_name":"V Norddjurs","lang":"da","start_url":"./","display":"standalone","background_color":"#ffffff","theme_color":"#075a78","icons":[]}
+{
+  "name": "Venstre Norddjurs",
+  "short_name": "Venstre Norddjurs",
+  "description": "Venstre Norddjurs – nyheder, politikere og møder",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#093889",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
